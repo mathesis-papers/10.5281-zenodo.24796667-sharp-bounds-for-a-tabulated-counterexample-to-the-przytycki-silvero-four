@@ -1,0 +1,41 @@
+{
+  "archive_bytes": 10740,
+  "archive_sha256": "2538ea979a3a8cf62282f5afd38c80cc4fcb6f42e1e7144ceba0d849ea1876cd",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v2/manuscript/README.md": {
+      "archive_path": "README.md",
+      "bytes": 1689,
+      "sha256": "c6ece57866cb194a0005696fe407f4f37b1920c6586ba8b089062f266becabce"
+    },
+    "versions/v2/manuscript/homfly.py": {
+      "archive_path": "homfly.py",
+      "bytes": 2863,
+      "sha256": "c6dda7bde62b27828085c05fc7360ff305c7c2ae299e18a5abc594c59485c2b1"
+    },
+    "versions/v2/manuscript/homfly.txt": {
+      "archive_path": "homfly.txt",
+      "bytes": 209,
+      "sha256": "69ca93a70ec1967b7d8d103569230f2ddae2107e0024c716eefd08fe7068c5c2"
+    },
+    "versions/v2/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 12715,
+      "sha256": "2b4f433370b7aadf768be6dc7dbee2baec62324f98b15386bc6f7fef03a84d09"
+    },
+    "versions/v2/manuscript/verification.txt": {
+      "archive_path": "verification.txt",
+      "bytes": 809,
+      "sha256": "fb8680136716ca41f6beee7f760cf3a8866278378d82ca535dae60e7c63c3b88"
+    },
+    "versions/v2/manuscript/verify.py": {
+      "archive_path": "verify.py",
+      "bytes": 6390,
+      "sha256": "c2fe36fe9b21c30948ce249bbc7b15ebbd2b958bcc90d3462d2951be42413f10"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 2
+}

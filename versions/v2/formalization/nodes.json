@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:przytycki-silvero-2024-four-braid-extreme-khovanov:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/Topology/FourBraidKhovanovCounterexample.lean"
+      },
+      "lineage": "collected:przytycki-silvero-2024-four-braid-extreme-khovanov:s1",
+      "macros": {
+        "\\Kh": "\\operatorname{Kh}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "przytycki-silvero-2024-four-braid-extreme-khovanov",
+      "scope": "in_scope",
+      "statement": "Let $D$ be the closure of the four-strand braid with signed generators\n\\[\n(1,2,1,1,-3,2,2,-3,2,1,2).\n\\]\nIn unreduced integral framed Khovanov homology,\n$\\Kh_{*,j}(D)=0$ for $j<-13$, and\n$\\Kh_{*,-13}(D)\\cong\\Z^2[-3]\\oplus\\Z[-5]$. Hence the closure has\nbraid index at most four but violates the graded list of Corollary~1.6\nin its first nonzero row.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "przytycki-silvero-2024-four-braid-extreme-khovanov"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:przytycki-silvero-2024-four-braid-extreme-khovanov:2:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/Topology/FourBraidKhovanovCounterexample.lean"
+      },
+      "lineage": "collected:przytycki-silvero-2024-four-braid-extreme-khovanov:s2",
+      "macros": {
+        "\\Kh": "\\operatorname{Kh}",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "przytycki-silvero-2024-four-braid-extreme-khovanov",
+      "scope": "in_scope",
+      "statement": "The oriented link in Theorem~\\ref{thm:main} has braid index $4$ and crossing\nnumber $11$. Every eleven-crossing diagram of this oriented link has four\nSeifert circles and writhe $7$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "przytycki-silvero-2024-four-braid-extreme-khovanov"
+    }
+  ]
+}

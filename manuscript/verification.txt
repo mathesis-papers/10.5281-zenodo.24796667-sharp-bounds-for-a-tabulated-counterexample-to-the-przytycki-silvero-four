@@ -1,0 +1,12 @@
+2048 resolutions; maximum label grading 21; all gradings odd.
+Upper grading counts: [(9, 120), (11, 417), (13, 649), (15, 533), (17, 253), (19, 68), (21, 8)]
+J=21; basis sizes by resolution weight: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 1]
+Unit cancellations: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 1]
+Integral ranks by normalized homological degree: {}
+J=19; basis sizes by resolution weight: [0, 0, 0, 0, 0, 0, 0, 1, 28, 53, 31, 5]
+Unit cancellations: [0, 0, 0, 0, 0, 0, 0, 1, 27, 26, 5]
+Integral ranks by normalized homological degree: {}
+J=17; basis sizes by resolution weight: [0, 0, 0, 0, 0, 0, 9, 122, 277, 243, 88, 10]
+Unit cancellations: [0, 0, 0, 0, 0, 0, 9, 111, 165, 78, 10]
+Integral ranks by normalized homological degree: {5: 2, 6: 1}
+Framed row j=-13: Z^2 at i=-3 and Z at i=-5; zero elsewhere in this row.

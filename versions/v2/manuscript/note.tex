@@ -1,0 +1,250 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp bounds for a tabulated counterexample to the Przytycki--Silvero four-braid conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Extreme Khovanov homology; CC BY 4.0}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Kh}{\operatorname{Kh}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp bounds for a tabulated counterexample to the Przytycki--Silvero four-braid conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{2 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The braid tabulated by Livingston and Moore and the integral groups in the
+Knot Atlas for $L11n294$ give a counterexample to the graded braid-index
+conjecture of Przytycki and Silvero (2024, \S9.1, opening paragraph \cite{ps}).
+We verify the first nonzero
+framed row by integral cancellation: it has $\Z^2$ in degree $-3$ and $\Z$ in
+degree $-5$, putting the singleton below the rank-two summand. A HOMFLY
+calculation from the braid and Morton's degree bounds show that the braid
+index is exactly four and the crossing number exactly eleven. Every minimal
+diagram of this oriented link has four Seifert circles and writhe seven.
+\end{abstract}
+
+\section{The graded assertion}
+Corollary~1.6 of \cite{ps} concerns the lowest quantum grading in
+which a closed four-braid diagram has \emph{chain groups}. It allows
+$0$, $\Z$ in one degree, or $\Z[k]\oplus\Z^r[i]$ with $k\ge i$ and
+$1\le r\le 3$, where $\Z[d]$ is placed in framed homological degree $d$.
+Section~9.1 asks whether a link whose lowest \emph{nonzero homology}
+row falls outside that graded list must have braid index greater than four.
+The distinction matters when the potential extreme row is acyclic.
+LinkInfo \cite{linkinfo} tabulates the braid for $L11n294\{0,0\}$,
+and the Knot Atlas integral table \cite{atlas} lists the same uppermost
+row in oriented conventions. We give a computation from the braid word
+alone, including the vanishing of the two higher rows over $\Z$.
+
+\begin{theorem}\label{thm:main}
+Let $D$ be the closure of the four-strand braid with signed generators
+\[
+(1,2,1,1,-3,2,2,-3,2,1,2).
+\]
+In unreduced integral framed Khovanov homology,
+$\Kh_{*,j}(D)=0$ for $j<-13$, and
+$\Kh_{*,-13}(D)\cong\Z^2[-3]\oplus\Z[-5]$. Hence the closure has
+braid index at most four but violates the graded list of Corollary~1.6
+in its first nonzero row.
+\end{theorem}
+
+\begin{proof}
+Write $(I,J)$ for the normalized oriented cohomological and quantum
+gradings. The braid has nine positive and two negative crossings and
+writhe $w=7$. In the ordinary unreduced cube \cite{khovanov,barnatan}, a
+resolution with $s$ one-smoothings, $c$ circles and $a$ labels $X$ has
+\[
+I=s-2,\qquad J=s+5+c-2a.
+\]
+For the $2^{11}$ resolutions the largest value of $s+5+c$ is $21$,
+and all these values are odd (see \S\ref{sec:cube}). Thus the only
+rows above $17$ that can contribute are $21$ and $19$.
+
+The unit cancellations in \S\ref{sec:cube} show that both rows are
+contractible over $\Z$ and that the row at $J=17$ is equivalent to a
+zero-differential complex with two generators at $I=5$ and one at $I=6$.
+Remark~2.1 of \cite{ps} gives $i=w-2I$ and $j=3w-2J$, so
+$J=17$ becomes $j=-13$, while $I=5,6$ become $i=-3,-5$.
+At a single degree the two summands of the allowed list cannot account
+for two occupied degrees. At distinct degrees the singleton must occur
+at the higher degree $k$, whereas here the higher degree has rank two.
+The braid itself provides the bound of four on the braid index.
+\end{proof}
+
+The diagram is not Khovanov B-adequate: its lowest framed chain row
+corresponds to $J=21$ and is acyclic. This is consistent with
+Corollary~9.2 of \cite{ps}, which excludes a B-adequate four-strand
+presentation when the first nonzero row is forbidden. Forgetting the
+homological grading would make the group $\Z^3$, which is allowed;
+the counterexample uses the grading.
+
+\section{The signed cube and integral cancellation}\label{sec:cube}
+At each of eleven cyclic levels take four seam vertices. At a positive
+generator the $0$-smoothing is vertical and the $1$-smoothing joins the
+two adjacent vertices at each end of the crossing (a cup and a cap);
+at a negative generator interchange $0$ and $1$. The other two strands
+are vertical in either case. Identifying the last bottom seam with the
+first top seam makes the resolution circles exactly the connected
+components. For the $2^{11}$ bit masks, the counts by all-$1$-label
+quantum grading $s+5+c$ are
+\[
+\begin{array}{c|rrrrrrr}
+s+5+c&9&11&13&15&17&19&21\\\hline
+\text{masks}&120&417&649&533&253&68&8.
+\end{array}
+\]
+
+In row $J$, take one basis vector for each subset of
+$(s+5+c-J)/2$ circles to be labeled $X$, with all other circles labeled
+$1$. A nonintegral or out-of-range subset size gives no basis vectors.
+Changing a bit from $0$ to $1$ applies multiplication in $\Z[X]/(X^2)$
+for a merge and $\Delta(1)=1\otimes X+X\otimes 1$,
+$\Delta(X)=X\otimes X$ for a split. Other labels are fixed. The sign is
+$(-1)^b$, where $b$ counts the ones before the changed bit. These rules
+give the complete integer matrices with columns indexed by sources.
+
+To compute their homology over $\Z$, move a unit entry $u=\pm1$ to the
+top left by relabeling the source and target bases. For the block form
+\(\left(\begin{smallmatrix}u&R\\S&M\end{smallmatrix}\right)\), integral
+column and row operations give the block diagonal matrix
+$\operatorname{diag}(u,M-Su^{-1}R)$. Explicitly, subtract the pivot
+column times $u^{-1}R$ from the other columns, then the pivot row times
+$Su^{-1}$ from the other rows. In the new bases the preceding map has
+zero pivot coordinate and the following map kills the pivot basis vector,
+by $d^2=0$. On the complementary complex their matrices are obtained by
+deleting that row of the preceding map and column of the following map:
+the column operations preserve the other source coordinates and the row
+operations fix the other target basis vectors. The discarded pair is
+contractible, so this operation preserves integral homology, not just
+its rational rank.
+
+Order masks by their binary integer (first crossing the least
+significant bit), components by least seam vertex, and subsets
+lexicographically in the component order. In increasing $s$, take the
+first unit in row-major order until none remains. The table gives the
+basis sizes $n_s$ before cancellation and the numbers $p_s$ canceled
+between weights $s$ and $s+1$. Earlier weights all have size zero.
+\[
+\begin{array}{c@{\quad}l|rrrrrr}
+J&&s=6&7&8&9&10&11\\\hline
+21& n_s&0&0&0&3&4&1\\
+  & p_s&0&0&0&3&1&0\\
+19& n_s&0&1&28&53&31&5\\
+  & p_s&0&1&27&26&5&0\\
+17& n_s&9&122&277&243&88&10\\
+  & p_s&9&111&165&78&10&0
+\end{array}
+\]
+The companion \texttt{verify.py} constructs the seam graph, checks the
+matrix products $d_{s+1}d_s$, and computes the displayed cancellations
+using integer arithmetic. In all three rows every residual matrix entry
+is zero. At each weight the surviving rank is $n_s-p_{s-1}-p_s$:
+there are no survivors at $J=21,19$, and at $J=17$ only $s=7,8$ survive,
+with ranks $2,1$ respectively.
+
+\section{Sharp braid and crossing bounds}\label{sec:sharp}
+
+\begin{proposition}\label{prop:sharp}
+The oriented link in Theorem~\ref{thm:main} has braid index $4$ and crossing
+number $11$. Every eleven-crossing diagram of this oriented link has four
+Seifert circles and writhe $7$.
+\end{proposition}
+
+\begin{proof}
+Use the skein convention $v^{-1}P_+-vP_-=zP_0$, with $P$ of the unknot
+equal to $1$. The braid has $v$-degree interval $[4,10]$ and top $z$-degree $8$.
+The coefficient of $z^8$ is $-v^6$, and the coefficients of $v^4$ and
+$v^{10}$ are $z^6+6z^4+11z^2+8+2z^{-2}$ and $-z^2-1-z^{-2}$,
+respectively. Here is a finite computation of these degrees from the braid.
+
+For an $n$-braid $\beta$ of writhe $w$, put
+$P(\widehat\beta)=v^w\tau_n(\beta)$. The skein relation gives
+$T_i^{-1}=T_i-z$ and $T_i^2=1+zT_i$ for the normalized braid generators.
+For a permutation $u$, let $T_u$ be the product along a reduced expression.
+Right multiplication by $T_i$ gives $T_{us_i}$ plus $zT_u$ precisely when
+$u(i)>u(i+1)$; the quadratic relation gives the extra term in this case.
+The trace is cyclic. For a word $x$ on $n-1$ strands, adding an unlinked
+strand and positively stabilizing give, respectively,
+\[
+\tau_n(x)=\frac{v^{-1}-v}{z}\,\tau_{n-1}(x),\qquad
+\tau_n(xT_{n-1})=v^{-1}\tau_{n-1}(x),\qquad \tau_1(1)=1.
+\]
+Indeed the unknot skein relation gives the unlink factor, and positive
+stabilization preserves the closure while increasing writhe by one.
+If $n$ lies at position $k<n$ in $u$, slide it to the last position,
+giving $u=u' s_{n-1}\cdots s_k$ with a length-additive factorization.
+Cyclicity moves $T_{n-1}$ to the end, so its trace reduces to
+$v^{-1}\tau_{n-1}(T_{u'}T_{n-2}\cdots T_k)$. If $n$ is already last, use
+the unlink factor. The companion \texttt{homfly.py} applies these rules to
+the eleven generators and returns the exact Laurent coefficients; they also
+agree with the Knot Atlas polynomial \cite{atlas}, which uses $a=v^{-1}$.
+
+For any diagram of the oriented link, write $s,c,w$ for its Seifert-circle
+count, crossing count and writhe. Morton's bounds \cite[Theorems~1 and~2]{morton}
+give
+\[
+ w-s+1\le 4\le 10\le w+s-1,\qquad 8\le c-s+1.
+\]
+Thus $s\ge 4$ and $c\ge 11$. A braid diagram on $n$ strands has $s=n$,
+so the displayed word realizes both lower bounds. If $c=11$, then $s=4$
+and the $v$-bounds force $w=7$.
+\end{proof}
+
+By Corollary~9.2 of \cite{ps}, no four-strand braid diagram of this link is
+Khovanov B-adequate. Thus the smallest braid index at which the link can be
+represented does not admit a B-adequate braid diagram. The crossing bound
+above is for this link only and does not provide a general adequacy criterion.
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/Topology/FourBraidKhovanovCounterexample.lean}{pinned Lean source},
+\texttt{fourBraid\_integral\_extreme\_counterexample} proves the upper
+row cutoff, the indicated integral row equivalences and the forbidden
+framed rank pattern for the signed cube; \texttt{gradedExtremeClaim\_refuted}
+refutes the resulting statement for that presentation. The identification
+with the link invariant uses the usual Khovanov cube and the framing
+conversion in \cite[Remark~2.1]{ps}. Proposition~\ref{prop:sharp} uses the
+HOMFLY computation and the written degree-bound argument.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{ps} J. H. Przytycki and M. Silvero,
+\emph{Khovanov homology, wedges of spheres and complexity},
+\href{https://doi.org/10.1007/s13398-024-01594-z}{Rev. R. Acad. Cienc. Exactas F\'{i}s. Nat. Ser. A Mat.},
+\href{https://arxiv.org/abs/2305.18648v1}{arXiv:2305.18648v1}.
+\bibitem{khovanov} M. Khovanov, \emph{A categorification of the Jones polynomial},
+Duke Math. J. \textbf{101} (2000), 359--426,
+\href{https://doi.org/10.1215/S0012-7094-00-10131-7}{doi:10.1215/S0012-7094-00-10131-7}.
+\bibitem{barnatan} D. Bar-Natan, \emph{On Khovanov's categorification of the Jones polynomial},
+Algebr. Geom. Topol. \textbf{2} (2002), 337--370,
+\href{https://arxiv.org/abs/math/0201043}{arXiv:math/0201043}.
+\bibitem{linkinfo} C. Livingston and A. H. Moore, \emph{LinkInfo: Table of Link Invariants},
+entry $L11n294\{0,0\}$, braid notation and Khovanov polynomial;
+\href{https://pypi.org/project/database-knotinfo/2026.11.2/}{CSV snapshot 2026.11.2}.
+\bibitem{atlas} \emph{The Knot Atlas}, entry $L11n294$:
+\href{https://katlas.org/index.php?oldid=1107781}{integral Khovanov homology},
+\href{https://katlas.org/index.php?oldid=92025}{HOMFLY polynomial}.
+\bibitem{morton} H. R. Morton, \emph{Seifert circles and knot polynomials},
+Math. Proc. Cambridge Philos. Soc. \textbf{99} (1986), 107--109,
+\href{https://doi.org/10.1017/S0305004100063982}{doi:10.1017/S0305004100063982}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

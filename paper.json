@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 67257,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d9ace982f1fbf7aef2a22888661adbc488cd0fe4d8e2846d4ca704d63e25aa3e",
+      "sha256": "d9ace982f1fbf7aef2a22888661adbc488cd0fe4d8e2846d4ca704d63e25aa3e"
+    },
+    "source": {
+      "bytes": 10740,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2538ea979a3a8cf62282f5afd38c80cc4fcb6f42e1e7144ceba0d849ea1876cd",
+      "sha256": "2538ea979a3a8cf62282f5afd38c80cc4fcb6f42e1e7144ceba0d849ea1876cd"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The braid tabulated by Livingston and Moore and the integral groups in the Knot Atlas for L11n294 give a counterexample to the graded braid-index conjecture of Przytycki and Silvero (2024, §9.1, opening paragraph). Integral cancellation gives the first nonzero framed row with free rank two in degree −3 and free rank one in degree −5. The HOMFLY polynomial gives exact braid index four and crossing number eleven. Every minimal diagram of this oriented link has four Seifert circles and writhe seven.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "3b3823c2baa0c0fc0d80640e5192ee2b8214fddf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/3b3823c2baa0c0fc0d80640e5192ee2b8214fddf/D5/S3/Topology/FourBraidKhovanovCounterexample.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 67257,
+      "sha256": "d9ace982f1fbf7aef2a22888661adbc488cd0fe4d8e2846d4ca704d63e25aa3e",
+      "url": "/api/v1/collected-papers/przytycki-silvero-2024-four-braid-extreme-khovanov/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-03T20:18:55.572516463Z",
+    "record": "przytycki-silvero-2024-four-braid-extreme-khovanov",
+    "repository_name": "10.5281-zenodo.24796667-sharp-bounds-for-a-tabulated-counterexample-to-the-przytycki-silvero-four",
+    "source": {
+      "bytes": 10740,
+      "sha256": "2538ea979a3a8cf62282f5afd38c80cc4fcb6f42e1e7144ceba0d849ea1876cd",
+      "url": "/api/v1/collected-papers/przytycki-silvero-2024-four-braid-extreme-khovanov/files/source?version=2"
+    },
+    "title": "Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-03T20:18:55.572516463Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "przytycki-silvero-2024-four-braid-extreme-khovanov"
+  }
+}
