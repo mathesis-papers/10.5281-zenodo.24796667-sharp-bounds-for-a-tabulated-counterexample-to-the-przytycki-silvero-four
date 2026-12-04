@@ -5,13 +5,15 @@
 The braid tabulated by Livingston and Moore and the integral groups in the Knot Atlas for L11n294 give a counterexample to the graded braid-index conjecture of Przytycki and Silvero (2024, §9.1, opening paragraph). Integral cancellation gives the first nonzero framed row with free rank two in degree −3 and free rank one in degree −5. The HOMFLY polynomial gives exact braid index four and crossing number eleven. Every minimal diagram of this oriented link has four Seifert circles and writhe seven.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24796668](https://doi.org/10.5281/zenodo.24796668)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24796667](https://doi.org/10.5281/zenodo.24796667)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [przytycki-silvero-2024-four-braid-extreme-khovanov](https://mathesis-omega-research.apps.chrono-ai.fun/papers/przytycki-silvero-2024-four-braid-extreme-khovanov?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/przytycki-silvero-2024-four-braid-extreme-khovanov?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp bounds for a tabulated counterexample to the Przytycki–Silvero four-braid conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.24796668
 
 ## Statement progress
 
